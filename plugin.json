@@ -1,0 +1,17 @@
+{
+  "name": "reb-rental-property-tax-filing",
+  "displayName": "Tính và kê khai thuế cho thuê nhà, văn phòng, mặt bằng (GTGT + TNCN)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/reb-rental-property-tax-filing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tính và kê khai thuế cho thuê nhà, văn phòng, mặt bằng (GTGT + TNCN) - tính toán chính xác nghĩa vụ thuế GTGT, thuế TNCN, lệ phí môn bài và quy trình kê khai | AI Skill BĐS & Đấu thầu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill reb-rental-property-tax-filing cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho reb-rental-property-tax-filing"
+  ]
+}
